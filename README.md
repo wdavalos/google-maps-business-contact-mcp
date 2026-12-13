@@ -1,6 +1,6 @@
 # Google Maps Business Contact Scraper MCP
 
-Scrape business contact information from Google Maps — names, addresses, phone numbers, websites, ratings, and reviews. Built as an Apify MCP (Model Context Protocol) standby actor for AI agents and LLM integrations.
+Google Maps business contact scraper for AI agents: extract names, addresses, phone numbers, websites, ratings, and reviews from Google Maps listings. Built as an Apify MCP (Model Context Protocol) standby actor for AI agents and LLM integrations.
 
 [Apify Store Listing](https://apify.com/red.cars/google-maps-business-contact-mcp) | [ScraperFleet data page](https://scraperfleet.com/actors/google-maps-business-contact-mcp/)
 
